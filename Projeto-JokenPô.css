@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(177, 175, 175);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.botoes {
+    margin-top: 30px;
+    display: flex;
+    gap: 30px;
+}
+
+button {
+    padding: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: opacity 0.5s;
+}
+
+#pedra {
+    background-color: #006400;
+}
+
+#papel {
+    background-color: #8B0000;
+}
+
+#tesoura {
+    background-color: #4682B4;
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#sua-pontuação span {
+    color: rgb(28, 28, 181);
+}
+
+#pontuação-maquina span {
+    color: #d60909;
+}
+
+/* Estilização para a mensagem de resultado */
+.resultado {
+    font-size: 24px;
+    margin-top: 20px;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Estilos específicos para o resultado da rodada */
+.vitoria {
+    background-color: #e6ffe6;
+    color: #006400;
+}
+
+.derrota {
+    background-color: #ffe6e6;
+    color: #8B0000;
+}
+
+.empate {
+    background-color: #ffffcc;
+    color: #333333;
+}
